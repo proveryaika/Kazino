@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>НЕКАСИНО — симулятор удачи</title>
+<title>НЕКАСИНО — интерфейсная ошибка 0x000</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{--bg:#090a10;--panel:#11131d;--panel2:#171a27;--line:#292d40;--muted:#858ba4;--text:#f4f4fb;--lime:#d6ff4f;--pink:#ff4fa3;--cyan:#59e5ff;--purple:#9d7bff}
@@ -20,10 +20,35 @@ main{min-width:0}.hero{padding:28px 30px;border-radius:22px;border:1px solid #39
 .footer{text-align:center;color:#646b81;font-size:9px;letter-spacing:1px;padding:24px}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:4px;padding:8px}.navlabel,.sidefoot{display:none}.nav{white-space:nowrap;width:auto;padding:11px}.gamebox{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.casegrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.shell{padding:10px}.top{padding:11px}.brand{font-size:14px}.status{display:none}.hero{padding:22px}.cards{grid-template-columns:1fr 1fr;gap:8px}.game{padding:12px;min-height:150px}.game h3{font-size:10px}.game p{font-size:9px}.panel{padding:13px}.balance b{font-size:15px}}
+
+/* РЕЖИМ: КОНТРОЛИРУЕМЫЙ ВИЗУАЛЬНЫЙ КОЛЛАПС */
+:root{--lime:#ff4de1;--pink:#b7ff00;--cyan:#ff9d00;--purple:#00f0ff;--line:#4a245b}
+body{background-color:#08050d;background-image:repeating-linear-gradient(117deg,#ff00aa0a 0 2px,transparent 2px 13px),radial-gradient(ellipse at 9% 9%,#5a005b88,transparent 35%),radial-gradient(ellipse at 88% 75%,#00575a66,transparent 38%);font-family:"Courier New",monospace;cursor:crosshair}
+body:before{content:"НЕ ТРОГАЙ ЭТО / 404 / УДАЧА НЕ НАЙДЕНА / НЕ ТРОГАЙ ЭТО / 404 / УДАЧА НЕ НАЙДЕНА / ";position:fixed;z-index:8;top:0;left:0;width:100%;height:17px;overflow:hidden;background:#eaff00;color:#170018;font:900 10px monospace;letter-spacing:3px;white-space:nowrap;pointer-events:none;animation:ticker 13s linear infinite}
+@keyframes ticker{to{transform:translateX(-22%)}}
+.shell{max-width:1510px;transform:rotate(-.18deg)}
+.top{border-radius:2px 24px 4px 19px;background:linear-gradient(90deg,#26052d,#11131d 42%,#092c2b);border:2px dashed #ff4de1;box-shadow:8px 8px 0 #ff4de133,-8px -5px 0 #00f0ff22}
+.brand{font-family:Impact,sans-serif;font-style:italic;letter-spacing:3px;transform:rotate(-2deg);text-shadow:3px 2px #ff00a8,-2px -2px #00f0ff}.brand span{color:#ff4de1}.brand small{letter-spacing:5px;transform:rotate(2deg)}
+.status{color:#ff4de1;text-decoration:underline wavy #dfff00}.balance{border-radius:2px 18px 2px 14px;transform:rotate(2deg);background:repeating-linear-gradient(45deg,#24200b,#24200b 5px,#141c12 5px,#141c12 10px);border:2px solid #eaff00}.balance b{color:#eaff00;text-shadow:2px 0 #ff00b7,-2px 0 #00d9ff}
+.layout{grid-template-columns:minmax(155px,220px) 1fr;gap:11px}.side{border-radius:3px 27px 2px 19px;background:linear-gradient(160deg,#201025,#0c2022);border:1px dotted #ff4de1;transform:rotate(.45deg)}
+.nav{font-family:Impact,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border-radius:2px 14px 2px 9px;transform:skew(-2deg);color:#e5b7df}.nav:nth-of-type(odd){margin-left:7px;transform:rotate(-1deg)}.nav:nth-of-type(even){margin-right:5px;transform:rotate(1deg)}.nav.active{background:#ff4de1;color:#140014;box-shadow:5px 4px 0 #eaff00}
+.hero{border-radius:4px 35px 2px 26px;background:repeating-linear-gradient(135deg,#25102c,#25102c 11px,#171b2b 11px,#171b2b 22px);border:2px solid #ff4de1;box-shadow:inset 0 0 50px #00f0ff18,9px 8px 0 #00f0ff22;transform:rotate(.25deg)}.hero h1{font-family:Impact,sans-serif;letter-spacing:1px;text-shadow:3px 3px #ff00b7,-2px -1px #00eaff;transform:skew(-3deg)}.hero p{font-family:Georgia,serif;letter-spacing:.4px}.chip{border-radius:2px 18px 2px 18px;transform:rotate(-2deg);background:#100817;color:#eaff00}
+.sectionhead h2{font-family:Impact,sans-serif;letter-spacing:2px;text-shadow:2px 1px #ff00a8;transform:rotate(-.6deg)}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.game{border-radius:2px 23px 4px 15px;background:linear-gradient(145deg,#24112a,#101b23);border:1px dashed #ff4de1;box-shadow:4px 4px 0 #00f0ff1c;transform:rotate(-.45deg)}.game:nth-child(2n){transform:rotate(.65deg) translateY(4px)}.game:nth-child(3n){border-radius:22px 2px 19px 3px}.game h3{font-family:Impact,sans-serif;letter-spacing:1.5px}
+.game button,.primary{background:#eaff00;color:#160019;border-radius:2px 14px 2px 12px;box-shadow:4px 3px 0 #ff4de1;font-family:Impact,sans-serif;letter-spacing:1.5px;transform:rotate(-1deg)}
+.panel{border-radius:3px 27px 4px 19px;background:linear-gradient(145deg,#1d1025,#101d24);border:1px dashed #00eaff;box-shadow:7px 6px 0 #ff4de122}.stage{border-radius:2px 30px 3px 21px;background:repeating-linear-gradient(45deg,#1b1028,#1b1028 13px,#102027 13px,#102027 26px);border:2px dotted #ff4de1}.stage .big{filter:drop-shadow(4px 3px 0 #ff00b7);transform:rotate(-4deg) scale(1.05);animation:glitch 2.8s steps(2) infinite}
+@keyframes glitch{0%,91%,100%{translate:0 0;filter:drop-shadow(4px 3px 0 #ff00b7)}93%{translate:3px -2px;filter:drop-shadow(-4px 2px 0 #00eaff)}96%{translate:-2px 2px}}
+.controls{border-radius:3px 20px 2px 15px;background:repeating-linear-gradient(135deg,#201127,#201127 8px,#142027 8px,#142027 16px);border:1px dotted #eaff00}.controls label{font-family:Impact,sans-serif;letter-spacing:2px;color:#ff8ce2;transform:rotate(-1deg)}.controls input,.controls select{border-radius:2px 12px 2px 10px;border:2px dashed #ff4de1;background:#08070f;font-family:monospace}
+.case{border-radius:2px 20px 3px 13px;border:1px dashed #ff4de1;background:repeating-linear-gradient(35deg,#1d1024,#1d1024 7px,#142027 7px,#142027 14px);transform:rotate(-1deg)}.case:nth-child(even){transform:rotate(1.5deg) translateY(5px)}.case h3{font-family:Impact,sans-serif;letter-spacing:2px}.case button{border-radius:2px 12px 2px 8px;background:#ff4de1;color:#170017;font-family:Impact,sans-serif;letter-spacing:1px}
+.event{border-radius:2px 15px 2px 11px;border:1px dotted #51415b;background:#14101d;font-family:monospace}.footer{font-family:Impact,sans-serif;letter-spacing:3px;color:#b56da9;transform:rotate(.5deg)}
+button{transition:filter .12s,transform .12s}button:hover{filter:hue-rotate(95deg) saturate(2);transform:rotate(2deg) scale(1.035)!important}button:active{transform:scale(.94)!important}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{transform:none}.nav:nth-of-type(n){transform:none;margin:0}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.shell{transform:none}.top{margin-top:12px}.hero h1{font-size:27px}.cards{grid-template-columns:1fr 1fr}.game:nth-child(n){transform:none}}
+
 </style>
 </head>
 <body><div class="shell">
-<header class="top"><div class="brand">НЕ<span>КАСИНО</span><small>ПРОСТО СИМУЛЯТОР · 0% РЕАЛЬНОСТИ</small></div><div class="status">● ВСЁ ПОНАРОШКУ</div><div class="balance"><small>ТВОИ ФАНТИКИ</small><b id="balance">100 000</b></div></header>
+<header class="top"><div class="brand">НЕ<span>КАСИНО</span><small>СИСТЕМА НЕ ПОНЯЛА СИСТЕМУ · НЕ ТЫКАЙ</small></div><div class="status">● ВСЁ ПОНАРОШКУ</div><div class="balance"><small>ТВОИ ФАНТИКИ</small><b id="balance">100 000</b></div></header>
 <div class="layout"><aside class="side"><div class="navlabel">МЕНЮ НЕПОНЯТНОСТИ</div>
 <button class="nav active" data-tab="home"><i>⌂</i> Главная</button><button class="nav" data-tab="slots"><i>🎰</i> Автомат</button><button class="nav" data-tab="roulette"><i>🎯</i> Рулетка</button><button class="nav" data-tab="flip"><i>🪙</i> Монетка</button><button class="nav" data-tab="cases"><i>📦</i> Кейсы</button><button class="nav" data-tab="history"><i>≋</i> История</button>
 <div class="sidefoot">СЕРВЕР: НЕ СУЩЕСТВУЕТ<br>ШАНС: КАК ПОВЕЗЁТ<br>ЛИЦЕНЗИЯ: У КОТА</div></aside>
